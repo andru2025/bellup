@@ -1,0 +1,17 @@
+# --- Configuración local con credenciales (usar los .example como plantilla) ---
+config.php
+db_config.php
+install.id
+
+# --- Base de datos: archivos temporales de SQLite ---
+*.db-shm
+*.db-wal
+*.db-journal
+
+# --- Sistema / editores ---
+Thumbs.db
+.DS_Store
+desktop.ini
+*.log
+.vscode/
+.idea/
